@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import axios, { AxiosResponse } from 'axios';
-
+import SpeechRecognition, { useSpeechRecognition } from 'react-speech-recognition';
 const ImageWritingPrompt = () => {
   const [prompt, setPrompt] = useState('');
   const [imageSrc, setImageSrc] = useState<string | null>(null);
